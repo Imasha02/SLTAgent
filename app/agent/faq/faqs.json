@@ -1,0 +1,147 @@
+[
+  {
+    "id": "faults-001",
+    "category": "faults",
+    "question": "How can I report a fault or service interruption?",
+    "answer": "You can report a fault through the MySLT app (Android and Apple); by SMS to 1212 for a telephone fault: SSS VFAULT [10-digit telephone number]; by calling the contact center hotline 1212; by emailing 1212@slt.com.lk; or through SLT's social media support team (Facebook, Twitter, Instagram, YouTube).",
+    "source": "https://slt.lk/en/support",
+    "date_checked": "2026-11-16",
+    "verified": true
+  },
+  {
+    "id": "faults-002",
+    "category": "faults",
+    "question": "Where can I find troubleshooting tips, equipment setup help, password reset help and user guides?",
+    "answer": "SLT's support page lists self-support videos on the SLTMobitel YouTube channel for equipment configuration, troubleshooting tips, and reset of broadband credentials (password recovery). It also offers user guides for Fibre, the MySLT app, the PEOTVGO app and the SLTGO app, in English, Sinhala and Tamil.",
+    "source": "https://slt.lk/en/support",
+    "date_checked": "2026-11-16",
+    "verified": true
+  },
+  {
+    "id": "billing-001",
+    "category": "billing",
+    "question": "How can I pay my bill online?",
+    "answer": "You can pay online through the MySLT app, or through the SLT online payment portal at pay.slt.lk/web. Other third-party payment options are listed on SLT's bill payments page.",
+    "source": "https://slt.lk/en/support",
+    "date_checked": "2026-11-16",
+    "verified": true
+  },
+  {
+    "id": "billing-002",
+    "category": "billing",
+    "question": "Where can I pay my bill in person?",
+    "answer": "You can pay at SLTMobitel branch locations, at third-party locations such as supermarkets and banks, or at automated payment kiosks. Lists of locations are available on SLT's website.",
+    "source": "https://slt.lk/en/support",
+    "date_checked": "2026-11-16",
+    "verified": true
+  },
+  {
+    "id": "billing-003",
+    "category": "billing",
+    "question": "How can I check my bill balance and past payments?",
+    "answer": "Online, you can use the MyBill portal if you are a registered user, or the Instant Bill View portal without registration. You can also use the MySLT app, call the automated IVR service on 0112 12 12 12, or send an SMS to 1212: SSS BILL [10-digit telephone number] to get your account balance and last payment.",
+    "source": "https://slt.lk/en/support",
+    "date_checked": "2026-11-16",
+    "verified": true
+  },
+  {
+    "id": "billing-004",
+    "category": "billing",
+    "question": "How do I find my account number?",
+    "answer": "Send an SMS to 1212: SSS ACT [10-digit telephone number].",
+    "source": "https://slt.lk/en/support",
+    "date_checked": "2026-11-16",
+    "verified": true
+  },
+  {
+    "id": "billing-005",
+    "category": "billing",
+    "question": "How can I activate eBill?",
+    "answer": "You can activate eBill through the MySLT app, or register on the eBill portal at ebill.slt.lk.",
+    "source": "https://slt.lk/en/support",
+    "date_checked": "2026-11-16",
+    "verified": true
+  },
+  {
+    "id": "billing-006",
+    "category": "billing",
+    "question": "How can I make a complaint about my bill?",
+    "answer": "You can submit a bill complaint through the MySLT app, by emailing 1212@slt.com.lk, or through SLT's social media channels.",
+    "source": "https://slt.lk/en/support",
+    "date_checked": "2026-11-16",
+    "verified": true
+  },
+  {
+    "id": "data-001",
+    "category": "data",
+    "question": "How can I check my broadband data balance or usage?",
+    "answer": "You can use the MySLT app or the MySLT web portal at myslt.slt.lk, or send an SMS to 1212: SSS INT [10-digit telephone number] for your data balance.",
+    "source": "https://slt.lk/en/support",
+    "date_checked": "2026-11-16",
+    "verified": true
+  },
+  {
+    "id": "data-002",
+    "category": "data",
+    "question": "How can I add Extra GB to my broadband?",
+    "answer": "You can add Extra GB through the MySLT app or the MySLT web portal; by SMS to 1212: SSS EXGB [10-digit telephone number] [GB amount]; by calling the automated IVR on 0112 12 12 12; or with Quick Extra GB, by paying online and activating at billpay.slt.lk/bbtopup/.",
+    "source": "https://slt.lk/en/support",
+    "date_checked": "2026-11-16",
+    "verified": true
+  },
+  {
+    "id": "data-003",
+    "category": "data",
+    "question": "How can I get a data add-on such as the Meet bundle or Entertainment bundle?",
+    "answer": "You can add data add-ons through the MySLT app or the MySLT web portal, or by SMS to 1212: SSS ADDON [10-digit telephone number] [add-on code].",
+    "source": "https://slt.lk/en/support",
+    "date_checked": "2026-11-16",
+    "verified": true
+  },
+  {
+    "id": "data-004",
+    "category": "data",
+    "question": "How can I upgrade or downgrade my broadband package?",
+    "answer": "You can change your package through the MySLT app, by emailing 1212@slt.com.lk, or by contacting SLT's social media support team.",
+    "source": "https://slt.lk/en/support",
+    "date_checked": "2026-11-16",
+    "verified": true
+  },
+  {
+    "id": "newconn-001",
+    "category": "new connection",
+    "question": "How can I get a new broadband, PEOTV or telephone connection?",
+    "answer": "You can check Fibre and 4G/LTE coverage and view broadband and PEOTV package details on SLT's website, and submit a request online for a new connection.",
+    "source": "https://slt.lk/en/support",
+    "date_checked": "2026-11-16",
+    "verified": true
+  },
+  {
+    "id": "packages-001",
+    "category": "packages",
+    "question": "What broadband, fibre, data and PEOTV packages are available, and where can I see their prices and details?",
+    "answer": "Package details are on SLT's website: the support page links to the Broadband packages page (slt.lk/broadband/packages) and the PEOTV packages page (slt.lk/personal/peo-tv/packages-and-charges).",
+    "source": "https://slt.lk/en/support",
+    "date_checked": "2026-11-16",
+    "verified": false
+  },
+  {
+    "id": "contact-001",
+    "category": "contact",
+    "question": "How can I contact SLT customer support?",
+    "answer": "You can call the contact center hotline 1212, or email 1212@slt.com.lk. You can also use the MySLT app or SLT's social media support team.",
+    "source": "https://slt.lk/en/support",
+    "date_checked": "2026-11-16",
+    "verified": true
+  },
+  {
+    "id": "business-001",
+    "category": "business",
+    "question": "How can I get technical support for an SLT business or enterprise service?",
+    "answer": "For business technical support, contact your account manager, call the hotline 0112 389 389, or email 1212@slt.com.lk.",
+    "source": "https://slt.lk/en/support",
+    "date_checked": "2026-11-16",
+    "verified": true
+  }
+  
+]
